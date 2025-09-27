@@ -1,0 +1,96 @@
+# Build directories
+build/
+bin/
+lib/
+out/
+
+# Visual Studio / MSBuild
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# Object files
+*.o
+*.obj
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Downloaded dependencies
+libsodium/
+libsodium.zip
+_deps/
+
+# OS specific files
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# IDE files
+*.sublime-project
+*.sublime-workspace
+.idea/
+*.cbp
+*.layout
+*.depend
+
+# Package managers
+conandata.txt
+conanfile.py
+vcpkg_installed/
+
+# Testing
+CTestTestfile.cmake
+Testing/
+
+# Custom exclusions for this project
+# Exclude any sensitive test data
+test_keys/
+*.key
+*.pem
